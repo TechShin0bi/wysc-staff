@@ -1,0 +1,137 @@
+// Caution Message Component
+.caution-message {
+  --icon-size: 1.25rem;
+  --padding-x: 1rem;
+  --padding-y: 0.875rem;
+  
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: var(--padding-y) var(--padding-x);
+  margin-bottom: 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.05);
+  transition: all 0.2s ease;
+
+  .icon {
+    width: var(--icon-size);
+    height: var(--icon-size);
+    flex-shrink: 0;
+    margin-top: 0.15em; // Slight optical alignment
+  }
+
+  .message {
+    flex: 1;
+    min-width: 0; // Prevent overflow
+  }
+
+  // Message types
+  &--error {
+    background-color: #fef2f2;
+    color: #b91c1c;
+    border-color: #fecaca;
+    
+    .icon {
+      color: #ef4444;
+    }
+  }
+
+  &--warning {
+    background-color: #fffbeb;
+    color: #92400e;
+    border-color: #fde68a;
+    
+    .icon {
+      color: #f59e0b;
+    }
+  }
+
+  &--info {
+    background-color: #eff6ff;
+    color: #1e40af;
+    border-color: #bfdbfe;
+    
+    .icon {
+      color: #3b82f6;
+    }
+  }
+
+  &--success {
+    background-color: #ecfdf5;
+    color: #065f46;
+    border-color: #a7f3d0;
+    
+    .icon {
+      color: #10b981;
+    }
+  }
+
+  // Sizes
+  &--sm {
+    --icon-size: 1rem;
+    --padding-x: 0.75rem;
+    --padding-y: 0.625rem;
+    font-size: 0.8125rem;
+    border-radius: 0.375rem;
+  }
+
+  &--lg {
+    --icon-size: 1.5rem;
+    --padding-x: 1.25rem;
+    --padding-y: 1.125rem;
+    font-size: 1rem;
+    border-radius: 0.625rem;
+    
+    .icon {
+      margin-top: 0.125em; // Adjust for larger icon
+    }
+  }
+
+  // Hover effect for interactive messages
+  &--interactive {
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    
+    &:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    }
+    
+    &:active {
+      transform: translateY(0);
+    }
+  }
+  
+  // Responsive
+  @media (max-width: 640px) {
+    --padding-x: 0.875rem;
+    
+    .icon {
+      margin-top: 0.2em; // Adjust for mobile touch targets
+    }
+  }
+}
+
+// Utility classes for direct usage
+.caution-error {
+  @extend .caution-message;
+  @extend .caution-message--error;
+}
+
+.caution-warning {
+  @extend .caution-message;
+  @extend .caution-message--warning;
+}
+
+.caution-info {
+  @extend .caution-message;
+  @extend .caution-message--info;
+}
+
+.caution-success {
+  @extend .caution-message;
+  @extend .caution-message--success;
+}

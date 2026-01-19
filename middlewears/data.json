@@ -1,0 +1,15 @@
+{
+    "user": {
+        "id": "2c407c94-1bd0-4b01-8aab-a4e83a56ae2b",
+        "username": "admin",
+        "email": "admin@admin.com",
+        "first_name": "Fotso",
+        "last_name": "Raims",
+        "is_staff": true,
+        "is_active": true
+    },
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYyNjg2NDI5LCJpYXQiOjE3NjI2ODYxMjksImp0aSI6IjhiYThmNjIwZDg2YjRjMzJhZGFmNDU4ZDhkZTBiZDQ3IiwidXNlcl9pZCI6IjJjNDA3Yzk0LTFiZDAtNGIwMS04YWFiLWE0ZTgzYTU2YWUyYiJ9.oQun9_yyp1xakRZoVpq5a72QJw_WdclCaHgOHrvTtFQ",
+    "isAuthenticated": true,
+    "error": null,
+    "timeLeft": null
+}

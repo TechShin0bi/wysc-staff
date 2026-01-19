@@ -1,0 +1,114 @@
+{
+  "HomePage": {
+    "title": "Hello world!"
+  },
+  "Common": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "dashboard": "Dashboard",
+    "createdOn": "Created On",
+    "actions": "Actions"
+  },
+  "LoginPage": {
+    "welcome": "Welcome",
+    "signInPrompt": "Please enter your details to sign in",
+    "emailLabel": "Email Address",
+    "passwordLabel": "Password",
+    "rememberMe": "Remember Me",
+    "forgotPassword": "Forgot Password?",
+    "signInButton": "Sign In",
+    "noAccount": "Don't have an account?",
+    "createAccount": "Create Account",
+    "usernameLabel": "Username",
+    "copyright": "Copyright © 2024 - WYSC"
+  },
+  "NotFound": {
+    "title": "Oops, something went wrong",
+    "message": "Error 404 Page not found. Sorry the page you're looking for doesn't exist or has been moved",
+    "backButton": "Back to Dashboard"
+  },
+  "Error": {
+    "anErrorOccurred": "An error occurred",
+    "unauthorized": "Unauthorized",
+    "forbidden": "Forbidden",
+    "notFound": "Not Found",
+    "validationFailed": "Validation Failed",
+    "tooManyRequests": "Too Many Requests",
+    "serverError": "Server Error",
+    "noResponse": "No Response",
+    "requestFailed": "Request Failed"
+  },
+  "Validation": {
+    "usernameRequired": "Username is required",
+    "emailRequired": "Email is required",
+    "invalidEmail": "Email is invalid",
+    "passwordRequired": "Password is required",
+    "passwordMinLength": "Password must be at least {length} characters long",
+    "passwordMaxLength": "Password must be at most {length} characters long",
+    "passwordInvalid": "Password is invalid",
+    "passwordConfirm": "Password confirmation does not match",
+    "loginFailed": "Login failed , Verify your credentials and try again"
+  },
+  "Header": {
+    "search": "Search",
+    "academicYear": "Academic Year",
+    "language": {
+      "english": "English",
+      "french": "French",
+      "spanish": "Spanish",
+      "german": "German"
+    },
+    "addNew": "Add New",
+    "students": "Students",
+    "teachers": "Teachers",
+    "staffs": "Staffs",
+    "invoice": "Invoice",
+    "notifications": "Notifications ({count})",
+    "markAllAsRead": "Mark all as read",
+    "today": "Today",
+    "thisWeek": "This Week",
+    "lastWeek": "Last Week",
+    "deny": "Deny",
+    "approve": "Approve",
+    "cancel": "Cancel",
+    "viewAll": "View All",
+    "myProfile": "My Profile",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "Breadcrumb": {
+    "userManagement": "User Management",
+    "role and Permissions": "Roles & Permissions"
+  },
+  "RolesPermissions": {
+    "pageTitle": "Roles & Permissions",
+    "addRoleButton": "Add Role",
+    "listTitle": "Roles & Permissions List",
+    "sort": {
+      "label": "Sort by A-Z",
+      "ascending": "Ascending",
+      "descending": "Descending",
+      "recentlyViewed": "Recently Viewed",
+      "recentlyAdded": "Recently Added"
+    },
+    "modals": {
+      "Common": {
+        "roleName": "Role Name"
+      },
+      "addRole": {
+        "title": "Add Role",
+        "save": "Add Role"
+      },
+      "editRole": {
+        "title": "Edit Role",
+        "save": "Save Changes"
+      },
+      "deleteRole": {
+        "title": "Delete Role",
+        "message": "Are you sure you want to delete this role?",
+        "warning": "This action cannot be undone.",
+        "delete": "Delete"
+      }
+    }
+  }
+}

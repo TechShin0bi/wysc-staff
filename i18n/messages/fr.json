@@ -1,0 +1,114 @@
+{
+  "HomePage": {
+    "title": "Bonjour le monde !"
+  },
+  "Common": {
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "dashboard": "Tableau de bord",
+    "createdOn": "Créé le",
+    "actions": "Actions"
+  },
+  "LoginPage": {
+    "welcome": "Bienvenue",
+    "signInPrompt": "Veuillez entrer vos identifiants pour vous connecter",
+    "emailLabel": "Adresse e-mail",
+    "passwordLabel": "Mot de passe",
+    "rememberMe": "Se souvenir de moi",
+    "forgotPassword": "Mot de passe oublié ?",
+    "signInButton": "Se connecter",
+    "noAccount": "Vous n'avez pas de compte ?",
+    "createAccount": "Créer un compte",
+    "usernameLabel": "Nom d'utilisateur",
+    "copyright": "Droits d'auteur © 2024 - WYSC"
+  },
+  "NotFound": {
+    "title": "Oups, quelque chose s'est mal passé",
+    "message": "Erreur 404 Page non trouvée. Désolé, la page que vous recherchez n'existe pas ou a été déplacée",
+    "backButton": "Retour au tableau de bord"
+  },
+  "Error": {
+    "anErrorOccurred": "Une erreur est survenue",
+    "unauthorized": "Non autorisé",
+    "forbidden": "Interdit",
+    "notFound": "Non trouvé",
+    "validationFailed": "Échec de la validation",
+    "tooManyRequests": "Trop de requêtes",
+    "serverError": "Erreur serveur",
+    "noResponse": "Pas de réponse",
+    "requestFailed": "Échec de la requête"
+  },
+  "Validation": {
+    "usernameRequired": "Le nom d'utilisateur est requis",
+    "emailRequired": "L'email est requis",
+    "invalidEmail": "L'email est invalide",
+    "passwordRequired": "Le mot de passe est requis",
+    "passwordMinLength": "Le mot de passe doit contenir au moins {length} caractères",
+    "passwordMaxLength": "Le mot de passe ne doit pas dépasser {length} caractères",
+    "passwordInvalid": "Le mot de passe est invalide",
+    "passwordConfirm": "La confirmation du mot de passe ne correspond pas",
+    "loginFailed": "Échec de la connexion, vérifiez vos identifiants et réessayez"
+  },
+  "Header": {
+    "search": "Rechercher",
+    "academicYear": "Année scolaire",
+    "language": {
+      "english": "Anglais",
+      "french": "Français",
+      "spanish": "Espagnol",
+      "german": "Allemand"
+    },
+    "addNew": "Ajouter",
+    "students": "Étudiants",
+    "teachers": "Enseignants",
+    "staffs": "Personnel",
+    "invoice": "Facture",
+    "notifications": "Notifications ({count})",
+    "markAllAsRead": "Tout marquer comme lu",
+    "today": "Aujourd'hui",
+    "thisWeek": "Cette semaine",
+    "lastWeek": "La semaine dernière",
+    "deny": "Refuser",
+    "approve": "Approuver",
+    "cancel": "Annuler",
+    "viewAll": "Voir tout",
+    "myProfile": "Mon profil",
+    "settings": "Paramètres",
+    "logout": "Déconnexion"
+  },
+  "Breadcrumb": {
+    "userManagement": "Gestion des utilisateurs",
+    "role and Permissions": "Rôles et permissions"
+  },
+  "RolesPermissions": {
+    "pageTitle": "Rôles et permissions",
+    "addRoleButton": "Ajouter un rôle",
+    "listTitle": "Liste des rôles et permissions",
+    "sort": {
+      "label": "Trier par A-Z",
+      "ascending": "Croissant",
+      "descending": "Décroissant",
+      "recentlyViewed": "Récemment consultés",
+      "recentlyAdded": "Récemment ajoutés"
+    },
+    "modals": {
+      "Common": {
+        "roleName": "Nom du rôle"
+      },
+      "addRole": {
+        "title": "Ajouter un rôle",
+        "save": "Ajouter le rôle"
+      },
+      "editRole": {
+        "title": "Modifier le rôle",
+        "save": "Enregistrer les modifications"
+      },
+      "deleteRole": {
+        "title": "Supprimer le rôle",
+        "message": "Êtes-vous sûr de vouloir supprimer ce rôle ?",
+        "warning": "Cette action est irréversible.",
+        "delete": "Supprimer"
+      }
+    }
+  }
+}
